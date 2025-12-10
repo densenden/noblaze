@@ -1,0 +1,436 @@
+{
+  "common": {
+    "start": "Start",
+    "getStarted": "Loslegen",
+    "next": "Weiter",
+    "back": "Zuruck",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "skip": "Uberspringen",
+    "continue": "Fortfahren",
+    "done": "Fertig",
+    "close": "Schliessen",
+    "loading": "Laden...",
+    "error": "Fehler",
+    "retry": "Erneut versuchen",
+    "yes": "Ja",
+    "no": "Nein",
+    "ok": "OK",
+    "confirm": "Bestatigen",
+    "delete": "Loschen",
+    "edit": "Bearbeiten",
+    "search": "Suchen",
+    "filter": "Filtern",
+    "sort": "Sortieren",
+    "refresh": "Aktualisieren",
+    "seeAll": "Alle anzeigen",
+    "learnMore": "Mehr erfahren"
+  },
+  "errors": {
+    "generic": "Etwas ist schiefgelaufen. Bitte versuche es erneut.",
+    "network": "Keine Internetverbindung. Bitte uberprufe deine Verbindung.",
+    "auth": "Authentifizierungsfehler. Bitte melde dich erneut an.",
+    "notFound": "Nicht gefunden.",
+    "sessionLoad": "Session konnte nicht geladen werden.",
+    "saveFailed": "Speichern fehlgeschlagen. Bitte versuche es erneut.",
+    "required": "Dieses Feld ist erforderlich.",
+    "invalidEmail": "Bitte gib eine gultige E-Mail-Adresse ein.",
+    "passwordTooShort": "Passwort muss mindestens 8 Zeichen haben."
+  },
+  "success": {
+    "saved": "Erfolgreich gespeichert!",
+    "updated": "Erfolgreich aktualisiert!",
+    "deleted": "Erfolgreich geloscht!",
+    "sessionCompleted": "Session abgeschlossen!"
+  },
+  "onboarding": {
+    "welcome": {
+      "title": "Willkommen bei NoBlaze",
+      "subtitle": "Du gehst raus aus dem Nebel. Diese App gibt dir bessere Optionen, wenn das Verlangen kommt.",
+      "tagline": "Klar im Kopf. Frei im Leben."
+    },
+    "situation": {
+      "title": "Wo stehst du gerade?",
+      "quit": "Ich habe gerade aufgehort",
+      "reduce": "Ich will reduzieren",
+      "curious": "Ich bin nur neugierig"
+    },
+    "times": {
+      "title": "Wann konsumierst du normalerweise?",
+      "subtitle": "Wahle alle Zeiten aus, die zutreffen.",
+      "morning": "Morgen",
+      "afternoon": "Nachmittag",
+      "evening": "Abend",
+      "night": "Nacht",
+      "weekend": "Nur Wochenende"
+    },
+    "goals": {
+      "title": "Was ist dir gerade am wichtigsten?",
+      "subtitle": "Wahle deine Prioritaten aus.",
+      "focus": "Fokus & Klarheit",
+      "relaxation": "Entspannung ohne Joint",
+      "sleep": "Besser schlafen",
+      "stress": "Stabil bleiben in Stress"
+    },
+    "progress": {
+      "step": "Schritt {{current}} von {{total}}"
+    }
+  },
+  "home": {
+    "greeting": "Hi {{name}}",
+    "greetingDefault": "Hi",
+    "intention": "Heute: Klar bleiben statt kiffen.",
+    "intentionAlt": "Dein Tag. Deine Entscheidung.",
+    "sosButton": "Ich habe gerade Lust zu kiffen",
+    "sosButtonShort": "SOS - Ich brauche Hilfe",
+    "quickAccess": {
+      "title": "Schneller Zugriff",
+      "reset": "3-Minuten Reset",
+      "resetDesc": "Kurzer Atem-Reset",
+      "focus": "10-Minuten Fokus-Flow",
+      "focusDesc": "Klarheit und Energie",
+      "evening": "Abend-Routine",
+      "eveningDesc": "Entspannt in den Abend"
+    },
+    "summary": {
+      "title": "Dein Tag",
+      "sessions": "{{count}} Session heute",
+      "sessions_plural": "{{count}} Sessions heute",
+      "noSessions": "Noch keine Sessions heute",
+      "mood": "Stimmung: {{score}}/10",
+      "streak": "{{days}} Tage Serie"
+    },
+    "trial": {
+      "title": "Testphase",
+      "daysLeft": "{{days}} Tage ubrig",
+      "dayLeft": "1 Tag ubrig",
+      "expired": "Testphase beendet",
+      "upgrade": "Jetzt upgraden"
+    }
+  },
+  "sos": {
+    "header": "Was geht gerade ab?",
+    "intro": "Lass uns herausfinden, was dir jetzt helfen kann.",
+    "mood": {
+      "title": "Wie fuhlst du dich gerade?",
+      "subtitle": "Wahle das Gefuhl, das am besten passt.",
+      "stressed": "Gestresst",
+      "empty": "Leer",
+      "sad": "Traurig",
+      "irritable": "Gereizt",
+      "bored": "Gelangweilt",
+      "anxious": "Angstlich",
+      "overwhelmed": "Uberfordert",
+      "restless": "Unruhig"
+    },
+    "time": {
+      "title": "Wie viel Zeit hast du?",
+      "subtitle": "Wahle die verfugbare Zeit.",
+      "short": "3 Min",
+      "shortDesc": "Schneller Reset",
+      "medium": "10 Min",
+      "mediumDesc": "Fokussierte Session",
+      "long": "20+ Min",
+      "longDesc": "Tiefe Entspannung"
+    },
+    "options": {
+      "title": "Deine Optionen",
+      "subtitle": "Basierend auf deiner Auswahl",
+      "showOptions": "Zeig mir Optionen",
+      "noOptions": "Keine passenden Sessions gefunden.",
+      "tryAgain": "Andere Auswahl versuchen"
+    },
+    "encouragement": {
+      "start": "Du schaffst das. Lass uns anfangen.",
+      "during": "Bleib dabei. Du machst das super.",
+      "after": "Gut gemacht! Du hast dich fur dich entschieden."
+    }
+  },
+  "session": {
+    "categories": {
+      "breath": "Atmung",
+      "yoga": "Yoga",
+      "mind": "Mind",
+      "sleep": "Schlaf",
+      "create": "Kreativ"
+    },
+    "details": {
+      "duration": "{{minutes}} Min",
+      "difficulty": "Schwierigkeit",
+      "difficultyLevels": {
+        "easy": "Leicht",
+        "medium": "Mittel",
+        "hard": "Fortgeschritten"
+      }
+    },
+    "player": {
+      "play": "Abspielen",
+      "pause": "Pause",
+      "restart": "Neu starten",
+      "complete": "Abschliessen"
+    },
+    "whyHelps": {
+      "title": "Warum hilft dir das?",
+      "hint": "Hinweis fur den Moment",
+      "hintText": "Du musst nichts perfekt machen, nur dabeibleiben."
+    },
+    "postCheck": {
+      "title": "Wie fuhlst du dich jetzt?",
+      "subtitle": "Kurzer Check-in nach der Session",
+      "mood": "Stimmung",
+      "moodScale": "1 = schlecht, 10 = super",
+      "craving": "Verlangen",
+      "cravingScale": "1 = kein Verlangen, 10 = starkes Verlangen",
+      "optional": "Optional"
+    },
+    "success": "Nice. Du hast dich fur dich entschieden - nicht fur den Joint.",
+    "successAlt": "Stark! Jede Session zahlt.",
+    "slip": {
+      "title": "Es ist passiert",
+      "message": "Okay, es ist passiert. Du bist nicht zuruck auf Null. Lass uns schauen, was du beim nachsten Mal anders machen kannst.",
+      "continue": "Weitermachen"
+    }
+  },
+  "explore": {
+    "title": "Entdecken",
+    "subtitle": "Finde die perfekte Session fur dich",
+    "tabs": {
+      "all": "Alle",
+      "quick": "Schnell (<5 Min)",
+      "focus": "Fokus & Energie",
+      "relaxation": "Entspannung & Schlaf",
+      "mind": "Mind & Lernen",
+      "creativity": "Kreativitat"
+    },
+    "types": {
+      "video": "Video",
+      "audio": "Audio",
+      "guide": "Anleitung"
+    },
+    "favorites": {
+      "title": "Favoriten",
+      "empty": "Noch keine Favoriten. Tippe auf den Stern, um Sessions zu speichern.",
+      "add": "Zu Favoriten hinzufugen",
+      "remove": "Aus Favoriten entfernen"
+    },
+    "locked": {
+      "title": "Premium Session",
+      "message": "Diese Session ist Teil von NoBlaze Plus.",
+      "unlock": "Freischalten"
+    },
+    "empty": {
+      "title": "Keine Sessions gefunden",
+      "message": "Versuche eine andere Kategorie."
+    }
+  },
+  "journey": {
+    "title": "Deine Reise",
+    "subtitle": "Dein Fortschritt im Uberblick",
+    "weekOverview": {
+      "title": "Diese Woche",
+      "days": {
+        "mon": "Mo",
+        "tue": "Di",
+        "wed": "Mi",
+        "thu": "Do",
+        "fri": "Fr",
+        "sat": "Sa",
+        "sun": "So"
+      }
+    },
+    "stats": {
+      "title": "Statistiken",
+      "totalSessions": "Sessions diese Woche",
+      "totalSessionsAll": "Sessions insgesamt",
+      "mostUsed": "Meistgenutzt",
+      "streak": "Aktuelle Serie",
+      "streakDays": "{{days}} Tage",
+      "longestStreak": "Langste Serie",
+      "avgMood": "Durchschnittliche Stimmung",
+      "avgCraving": "Durchschnittliches Verlangen"
+    },
+    "reflection": {
+      "title": "Wochenreflexion",
+      "question": "Was hat dir diese Woche am meisten geholfen?",
+      "placeholder": "Schreib hier deine Gedanken...",
+      "saved": "Reflexion gespeichert",
+      "previous": "Vorherige Reflexionen"
+    },
+    "mood": {
+      "title": "Stimmungsverlauf",
+      "subtitle": "Deine Stimmung der letzten 7 Tage",
+      "improving": "Deine Stimmung verbessert sich!",
+      "stable": "Deine Stimmung ist stabil.",
+      "needsAttention": "Achte auf dich."
+    },
+    "craving": {
+      "title": "Verlangen-Verlauf",
+      "subtitle": "Dein Verlangen der letzten 7 Tage",
+      "decreasing": "Dein Verlangen nimmt ab!",
+      "stable": "Dein Verlangen ist stabil.",
+      "increasing": "Das Verlangen ist starker. Bleib dran."
+    },
+    "empty": {
+      "title": "Noch keine Daten",
+      "message": "Starte deine erste Session, um deinen Fortschritt zu sehen."
+    }
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "sections": {
+      "preferences": "Einstellungen",
+      "account": "Konto",
+      "subscription": "Abonnement",
+      "support": "Support & Info"
+    },
+    "language": {
+      "title": "Sprache",
+      "de": "Deutsch",
+      "en": "English"
+    },
+    "theme": {
+      "title": "Design",
+      "dark": "Dunkel",
+      "light": "Hell",
+      "system": "System"
+    },
+    "notifications": {
+      "title": "Benachrichtigungen",
+      "reminders": "Erinnerungen",
+      "remindersDesc": "Tagliche Erinnerungen an deine Praxis"
+    },
+    "account": {
+      "title": "Konto",
+      "signedInAs": "Angemeldet als",
+      "email": "E-Mail",
+      "signOut": "Abmelden",
+      "signOutConfirm": "Mochtest du dich wirklich abmelden?",
+      "deleteAccount": "Konto loschen",
+      "deleteAccountConfirm": "Mochtest du dein Konto wirklich loschen? Diese Aktion kann nicht ruckgangig gemacht werden."
+    },
+    "subscription": {
+      "title": "Abonnement",
+      "status": "Status",
+      "trial": "Testphase",
+      "trialDays": "{{days}} Tage ubrig",
+      "active": "Aktiv",
+      "activeUntil": "Aktiv bis {{date}}",
+      "cancelled": "Gekundigt",
+      "expired": "Abgelaufen",
+      "manage": "Abonnement verwalten",
+      "upgrade": "Auf Plus upgraden",
+      "restore": "Kauf wiederherstellen"
+    },
+    "links": {
+      "privacy": "Datenschutz",
+      "terms": "Nutzungsbedingungen",
+      "help": "Professionelle Hilfe",
+      "helpDesc": "Ressourcen fur professionelle Unterstutzung",
+      "feedback": "Feedback senden",
+      "about": "Uber NoBlaze",
+      "version": "Version {{version}}"
+    }
+  },
+  "paywall": {
+    "title": "Deine Testphase ist beendet",
+    "titleAlt": "Upgrade auf NoBlaze Plus",
+    "subtitle": "Entsperre alle Inhalte mit NoBlaze Plus",
+    "benefits": {
+      "title": "Was du bekommst:",
+      "unlimited": "Unbegrenzter Zugang zu allen Sessions",
+      "programs": "Strukturierte Programme (4-8 Wochen)",
+      "offline": "Offline-Downloads",
+      "stats": "Erweiterte Statistiken",
+      "priority": "Prioritats-Support"
+    },
+    "pricing": {
+      "title": "Wahle deinen Plan",
+      "monthly": {
+        "title": "Monatlich",
+        "price": "{{price}}/Monat",
+        "priceValue": "3,99"
+      },
+      "annual": {
+        "title": "Jahrlich",
+        "price": "{{price}}/Jahr",
+        "priceValue": "39,00",
+        "save": "Spare 18%",
+        "popular": "Beliebteste Wahl"
+      }
+    },
+    "subscribe": "Jetzt abonnieren",
+    "subscribing": "Wird abonniert...",
+    "restore": "Kauf wiederherstellen",
+    "terms": "Mit dem Abonnement stimmst du unseren Nutzungsbedingungen und Datenschutzrichtlinien zu.",
+    "cancel": "Spater"
+  },
+  "auth": {
+    "signIn": {
+      "title": "Anmelden",
+      "subtitle": "Willkommen zuruck!",
+      "email": "E-Mail",
+      "emailPlaceholder": "deine@email.de",
+      "password": "Passwort",
+      "passwordPlaceholder": "Dein Passwort",
+      "button": "Anmelden",
+      "forgotPassword": "Passwort vergessen?",
+      "noAccount": "Noch kein Konto?",
+      "signUpLink": "Registrieren"
+    },
+    "signUp": {
+      "title": "Registrieren",
+      "subtitle": "Starte deine Reise",
+      "name": "Name",
+      "namePlaceholder": "Dein Name",
+      "email": "E-Mail",
+      "emailPlaceholder": "deine@email.de",
+      "password": "Passwort",
+      "passwordPlaceholder": "Mindestens 8 Zeichen",
+      "button": "Registrieren",
+      "hasAccount": "Schon ein Konto?",
+      "signInLink": "Anmelden"
+    },
+    "forgotPassword": {
+      "title": "Passwort zurucksetzen",
+      "subtitle": "Wir senden dir einen Link zum Zurucksetzen.",
+      "email": "E-Mail",
+      "emailPlaceholder": "deine@email.de",
+      "button": "Link senden",
+      "backToSignIn": "Zuruck zur Anmeldung"
+    }
+  },
+  "breathwork": {
+    "title": "Atemubung",
+    "patterns": {
+      "box": {
+        "title": "Box Breathing",
+        "description": "4-4-4-4: Ein, Halten, Aus, Halten"
+      },
+      "478": {
+        "title": "4-7-8 Atmung",
+        "description": "Beruhigend und einschlafend"
+      },
+      "coherent": {
+        "title": "Koharente Atmung",
+        "description": "5 Atemzuge pro Minute"
+      }
+    },
+    "phases": {
+      "inhale": "Einatmen",
+      "hold": "Halten",
+      "exhale": "Ausatmen",
+      "rest": "Pause"
+    },
+    "controls": {
+      "start": "Starten",
+      "pause": "Pause",
+      "resume": "Fortsetzen",
+      "stop": "Beenden",
+      "selectPattern": "Wahle ein Muster"
+    },
+    "timer": {
+      "remaining": "{{minutes}}:{{seconds}} ubrig",
+      "completed": "Atemubung abgeschlossen!"
+    }
+  }
+}

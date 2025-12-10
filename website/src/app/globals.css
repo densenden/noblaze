@@ -1,0 +1,266 @@
+@import "tailwindcss";
+
+/* NoBlaze Design System - Custom Theme */
+:root {
+  /* Background colors */
+  --background-dark: #0A0A0A;
+  --background-light: #F5F5F5;
+
+  /* Surface colors */
+  --surface-dark: #1A1A1A;
+  --surface-dark-alt: #2A2A2A;
+  --surface-light: #FFFFFF;
+  --surface-light-alt: #E5E5E5;
+
+  /* Accent colors */
+  --accent-primary: #D4A853;
+  --accent-primary-light: #E5B75F;
+  --accent-secondary: #C97B4A;
+
+  /* Status colors */
+  --success: #4CAF50;
+  --error: #F44336;
+  --warning: #FF9800;
+
+  /* Synthwave colors */
+  --neon-cyan: #00FFFF;
+  --neon-magenta: #FF00FF;
+  --twilight-blue: #1A1A2E;
+  --sunset-pink: #E94560;
+  --soft-cream: #FFE4A0;
+
+  /* Text colors */
+  --text-primary: #FFFFFF;
+  --text-secondary: #888888;
+
+  /* Border colors */
+  --border-color: rgba(255, 255, 255, 0.1);
+
+  /* Current mode */
+  --background: var(--background-dark);
+  --foreground: var(--text-primary);
+  --surface: var(--surface-dark);
+  --surface-alt: var(--surface-dark-alt);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-alt: var(--surface-alt);
+  --color-accent: var(--accent-primary);
+  --color-accent-light: var(--accent-primary-light);
+  --color-accent-secondary: var(--accent-secondary);
+  --color-neon-cyan: var(--neon-cyan);
+  --color-neon-magenta: var(--neon-magenta);
+  --color-success: var(--success);
+  --color-error: var(--error);
+  --color-warning: var(--warning);
+  --font-sans: var(--font-inter);
+}
+
+/* Force dark mode for the landing page */
+html {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--background-dark);
+  color: var(--text-primary);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Scan line overlay effect */
+.scan-lines {
+  position: relative;
+}
+
+.scan-lines::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 0, 0, 0.15) 2px,
+    rgba(0, 0, 0, 0.15) 4px
+  );
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* Neon glow effects */
+.glow-gold {
+  box-shadow: 0 0 20px rgba(212, 168, 83, 0.4),
+              0 0 40px rgba(212, 168, 83, 0.2),
+              0 0 60px rgba(212, 168, 83, 0.1);
+}
+
+.glow-gold-sm {
+  box-shadow: 0 0 10px rgba(212, 168, 83, 0.3),
+              0 0 20px rgba(212, 168, 83, 0.15);
+}
+
+.glow-cyan {
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.4),
+              0 0 40px rgba(0, 255, 255, 0.2);
+}
+
+.glow-magenta {
+  box-shadow: 0 0 20px rgba(255, 0, 255, 0.4),
+              0 0 40px rgba(255, 0, 255, 0.2);
+}
+
+/* Text glow */
+.text-glow-gold {
+  text-shadow: 0 0 10px rgba(212, 168, 83, 0.5),
+               0 0 20px rgba(212, 168, 83, 0.3);
+}
+
+/* Gradient backgrounds */
+.gradient-twilight {
+  background: linear-gradient(180deg, #0A0A0A 0%, #1A1A2E 50%, #0A0A0A 100%);
+}
+
+.gradient-sunset {
+  background: linear-gradient(180deg, #0A0A0A 0%, #1A1A2E 30%, #E94560 100%);
+}
+
+.gradient-hero {
+  background: linear-gradient(135deg, #0A0A0A 0%, #1A1A2E 50%, #16213E 100%);
+}
+
+/* Chromatic aberration text effect */
+.chromatic-text {
+  position: relative;
+}
+
+.chromatic-text::before,
+.chromatic-text::after {
+  content: attr(data-text);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.chromatic-text::before {
+  color: var(--neon-cyan);
+  left: -2px;
+  animation: chromatic-shift 3s ease-in-out infinite;
+  opacity: 0.7;
+}
+
+.chromatic-text::after {
+  color: var(--neon-magenta);
+  left: 2px;
+  animation: chromatic-shift 3s ease-in-out infinite reverse;
+  opacity: 0.7;
+}
+
+@keyframes chromatic-shift {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(1px); }
+}
+
+/* Button styles */
+.btn-primary {
+  background: linear-gradient(135deg, var(--accent-primary) 0%, var(--accent-primary-light) 100%);
+  color: #0A0A0A;
+  font-weight: 600;
+  padding: 12px 24px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 20px rgba(212, 168, 83, 0.5),
+              0 0 40px rgba(212, 168, 83, 0.3);
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  font-weight: 500;
+  padding: 12px 24px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  border-color: var(--accent-primary);
+  background: rgba(212, 168, 83, 0.1);
+}
+
+/* Card styles */
+.card {
+  background: var(--surface-dark);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.card-hover:hover {
+  border-color: var(--accent-primary);
+  transform: translateY(-4px);
+  transition: all 0.3s ease;
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Selection color */
+::selection {
+  background: var(--accent-primary);
+  color: #0A0A0A;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--surface-dark-alt);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-primary);
+}
+
+/* FAQ Accordion animation */
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+}
+
+.accordion-content.open {
+  max-height: 500px;
+}
+
+/* Animate on scroll helper */
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.animate-on-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}

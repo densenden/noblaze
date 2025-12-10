@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "NoBlaze",
+    "slug": "noblaze",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "scheme": "noblaze",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0A0A"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.studiosen.noblaze",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSHealthShareUsageDescription": "NoBlaze uses health data to track your mood and craving levels for personal progress monitoring.",
+        "NSHealthUpdateUsageDescription": "NoBlaze records mood and craving data to help you track your journey."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A0A0A"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.studiosen.noblaze",
+      "versionCode": 1
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "your-eas-project-id"
+      }
+    },
+    "owner": "studiosen"
+  }
+}

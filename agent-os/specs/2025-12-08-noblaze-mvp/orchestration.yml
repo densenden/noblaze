@@ -1,0 +1,200 @@
+# NoBlaze MVP - Intelligent Team Orchestration
+#
+# TEAM ROSTER:
+#
+# KAI (Suchtberater / Addiction Counselor)
+#   - Expertise: Craving intervention, recovery psychology, supportive UX
+#   - Focus: User moments of vulnerability, non-judgmental messaging
+#   - Assigned: SOS Flow, Onboarding, Journey tracking
+#
+# MAYA (Padagogin / Educator)
+#   - Expertise: Content structure, learning journeys, bilingual communication
+#   - Focus: Educational content, session organization, clear guidance
+#   - Assigned: Bilingual system, Explore library, Session content
+#
+# NOVA (3D Artist / WebGL Specialist)
+#   - Expertise: Three.js, shaders, particle systems, organic animations
+#   - Focus: Breathwork visualization, immersive calming experiences
+#   - Assigned: Breathwork WebGL tool
+#
+# LUNA (UI/UX Specialist)
+#   - Expertise: Design systems, component libraries, dark/light themes
+#   - Focus: Visual consistency, accessibility, premium aesthetic
+#   - Assigned: Design system, Home screen, Settings
+#
+# ARIA (Motion Designer / Animator)
+#   - Expertise: Micro-interactions, transitions, player UX
+#   - Focus: Smooth animations, media playback, engaging feedback
+#   - Assigned: Session player, animations
+#
+# FELIX (Full-Stack Engineer)
+#   - Expertise: Infrastructure, databases, auth, payments
+#   - Focus: Reliable foundation, security, integrations
+#   - Assigned: Setup, DB, Auth, Stripe, Testing
+
+task_groups:
+  # PHASE 1: Foundation (Felix)
+  - name: project-setup-configuration
+    agent: Felix
+    role: Full-Stack Engineer
+    claude_code_subagent: implementer
+    standards:
+      - all
+
+  - name: database-schema-migrations
+    agent: Felix
+    role: Full-Stack Engineer
+    claude_code_subagent: implementer
+    standards:
+      - all
+
+  - name: authentication-clerk
+    agent: Felix
+    role: Full-Stack Engineer
+    claude_code_subagent: implementer
+    standards:
+      - all
+
+  - name: design-system-theme
+    agent: Luna
+    role: UI/UX Specialist
+    claude_code_subagent: implementer
+    standards:
+      - all
+
+  - name: bilingual-content-system
+    agent: Maya
+    role: Padagogin / Educator
+    claude_code_subagent: implementer
+    standards:
+      - all
+
+  # PHASE 2: Core Features (Kai + Luna + Aria)
+  - name: onboarding-flow
+    agent: Kai
+    role: Suchtberater / Addiction Counselor
+    claude_code_subagent: implementer
+    rationale: First impression critical for vulnerable users, non-judgmental welcome
+    standards:
+      - all
+
+  - name: home-screen-dashboard
+    agent: Luna
+    role: UI/UX Specialist
+    claude_code_subagent: implementer
+    standards:
+      - all
+
+  - name: sos-craving-flow
+    agent: Kai
+    role: Suchtberater / Addiction Counselor
+    claude_code_subagent: implementer
+    rationale: Core intervention moment - requires deep understanding of craving psychology
+    standards:
+      - all
+
+  - name: session-player-screen
+    agent: Aria
+    role: Motion Designer / Animator
+    claude_code_subagent: implementer
+    rationale: Media playback UX, smooth transitions, engaging micro-interactions
+    standards:
+      - all
+
+  # PHASE 3: Supporting Features (Maya + Kai + Luna)
+  - name: explore-library-screen
+    agent: Maya
+    role: Padagogin / Educator
+    claude_code_subagent: implementer
+    rationale: Content organization, learning pathways, category structure
+    standards:
+      - all
+
+  - name: journey-profile-screen
+    agent: Kai
+    role: Suchtberater / Addiction Counselor
+    claude_code_subagent: implementer
+    rationale: Progress tracking without shame, supportive stats presentation
+    standards:
+      - all
+
+  - name: settings-screen
+    agent: Luna
+    role: UI/UX Specialist
+    claude_code_subagent: implementer
+    standards:
+      - all
+
+  # PHASE 4: Premium Features (Nova + Felix)
+  - name: breathwork-webgl-animation
+    agent: Nova
+    role: 3D Artist / WebGL Specialist
+    claude_code_subagent: implementer
+    rationale: Complex WebGL, Three.js particles, shader-based organic animations
+    standards:
+      - all
+
+  - name: stripe-subscription-integration
+    agent: Felix
+    role: Full-Stack Engineer
+    claude_code_subagent: implementer
+    standards:
+      - all
+
+  # PHASE 5: Backend Services (Felix + Maya)
+  - name: resend-email-integration
+    agent: Felix
+    role: Full-Stack Engineer
+    claude_code_subagent: implementer
+    rationale: Email infrastructure, transactional templates, webhook integration
+    standards:
+      - all
+
+  - name: admin-control-panel
+    agent: Felix
+    role: Full-Stack Engineer
+    claude_code_subagent: implementer
+    rationale: Admin dashboard, user management, analytics, Next.js app
+    standards:
+      - all
+
+  # PHASE 6: Marketing & Launch (Luna + Nova + Maya)
+  - name: landing-page-website
+    agent: Luna
+    role: UI/UX Specialist
+    claude_code_subagent: implementer
+    rationale: Marketing site, app showcase, premium aesthetic matching app
+    standards:
+      - all
+
+  - name: visual-effects-backdrop-system
+    agent: Nova
+    role: 3D Artist / WebGL Specialist
+    claude_code_subagent: implementer
+    rationale: Synthwave visual effects, scan lines, chromatic aberration, neon glow
+    standards:
+      - all
+
+  - name: app-store-assets-submission
+    agent: Maya
+    role: Padagogin / Educator
+    claude_code_subagent: implementer
+    rationale: App Store metadata, screenshots, bilingual descriptions
+    standards:
+      - all
+
+  # PHASE 7: Testing & Polish (Felix)
+  - name: test-review-gap-analysis
+    agent: Felix
+    role: Full-Stack Engineer
+    claude_code_subagent: implementer
+    standards:
+      - all
+
+  - name: final-polish-launch-checklist
+    agent: Felix
+    role: Full-Stack Engineer
+    claude_code_subagent: implementer
+    rationale: Performance, accessibility, security, launch preparation
+    standards:
+      - all

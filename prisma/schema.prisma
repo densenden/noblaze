@@ -1,0 +1,253 @@
+// Prisma schema for NoBlaze MVP
+// Database: PostgreSQL (Supabase)
+
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ============================================
+// USERS & AUTHENTICATION
+// ============================================
+
+/// User accounts synced from Clerk authentication
+model users {
+  id                    String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  email                 String    @unique
+  clerk_id              String?   @unique
+  trial_start_date      DateTime? @db.Timestamptz(6)
+  subscription_status   SubscriptionStatus @default(TRIAL)
+  subscription_end_date DateTime? @db.Timestamptz(6)
+  language_preference   String    @default("de") @db.VarChar(5)
+  theme_preference      String    @default("dark") @db.VarChar(10)
+  created_at            DateTime  @default(now()) @db.Timestamptz(6)
+  updated_at            DateTime  @updatedAt @db.Timestamptz(6)
+
+  // Relations
+  preferences   user_preferences?
+  sessions      user_sessions[]
+  favorites     user_favorites[]
+  reflections   user_reflections[]
+  email_logs    email_logs[]
+
+  @@index([clerk_id])
+  @@index([email])
+}
+
+/// User onboarding preferences and personalization settings
+model user_preferences {
+  id                String   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  user_id           String   @unique @db.Uuid
+  situation         UserSituation @default(QUIT)
+  consumption_times String[] @default([])
+  priority_goals    String[] @default([])
+  created_at        DateTime @default(now()) @db.Timestamptz(6)
+  updated_at        DateTime @updatedAt @db.Timestamptz(6)
+
+  // Relations
+  user users @relation(fields: [user_id], references: [id], onDelete: Cascade)
+}
+
+// ============================================
+// CONTENT SYSTEM
+// ============================================
+
+/// Supported languages for content translations
+model languages {
+  id         String   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  code       String   @unique @db.VarChar(5)
+  name       String   @db.VarChar(50)
+  created_at DateTime @default(now()) @db.Timestamptz(6)
+
+  // Relations
+  translations session_translations[]
+}
+
+/// Categories for session content
+model session_types {
+  id         String   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  key        SessionTypeKey @unique
+  name       String   @db.VarChar(50)
+  icon       String?  @db.VarChar(50)
+  created_at DateTime @default(now()) @db.Timestamptz(6)
+
+  // Relations
+  sessions sessions[]
+}
+
+/// Yoga, breathwork, mindset, sleep, and creativity sessions
+model sessions {
+  id               String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  type_id          String    @db.Uuid
+  duration_minutes Int
+  difficulty       Int       @default(1) @db.SmallInt
+  media_type       MediaType @default(VIDEO)
+  media_url        String
+  thumbnail_url    String?
+  is_sos           Boolean   @default(false)
+  tags             String[]  @default([])
+  created_at       DateTime  @default(now()) @db.Timestamptz(6)
+  updated_at       DateTime  @updatedAt @db.Timestamptz(6)
+
+  // Relations
+  type           session_types          @relation(fields: [type_id], references: [id], onDelete: Restrict)
+  translations   session_translations[]
+  user_sessions  user_sessions[]
+  user_favorites user_favorites[]
+
+  @@index([type_id])
+  @@index([is_sos])
+  @@index([duration_minutes])
+}
+
+/// Bilingual content for sessions (DE/EN)
+model session_translations {
+  id                String   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  session_id        String   @db.Uuid
+  language_id       String   @db.Uuid
+  title             String   @db.VarChar(200)
+  short_description String   @db.VarChar(500)
+  long_description  String?
+  why_it_helps      String[] @default([])
+  created_at        DateTime @default(now()) @db.Timestamptz(6)
+  updated_at        DateTime @updatedAt @db.Timestamptz(6)
+
+  // Relations
+  session  sessions  @relation(fields: [session_id], references: [id], onDelete: Cascade)
+  language languages @relation(fields: [language_id], references: [id], onDelete: Restrict)
+
+  @@unique([session_id, language_id])
+  @@index([language_id])
+}
+
+// ============================================
+// USER ACTIVITY & TRACKING
+// ============================================
+
+/// Completed session records with mood/craving tracking
+model user_sessions {
+  id             String   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  user_id        String   @db.Uuid
+  session_id     String   @db.Uuid
+  mood_before    Int?     @db.SmallInt
+  mood_after     Int?     @db.SmallInt
+  craving_before Int?     @db.SmallInt
+  craving_after  Int?     @db.SmallInt
+  completed_at   DateTime @default(now()) @db.Timestamptz(6)
+
+  // Relations
+  user    users    @relation(fields: [user_id], references: [id], onDelete: Cascade)
+  session sessions @relation(fields: [session_id], references: [id], onDelete: Cascade)
+
+  @@index([user_id])
+  @@index([session_id])
+  @@index([completed_at])
+}
+
+/// User favorite sessions for quick access
+model user_favorites {
+  id         String   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  user_id    String   @db.Uuid
+  session_id String   @db.Uuid
+  created_at DateTime @default(now()) @db.Timestamptz(6)
+
+  // Relations
+  user    users    @relation(fields: [user_id], references: [id], onDelete: Cascade)
+  session sessions @relation(fields: [session_id], references: [id], onDelete: Cascade)
+
+  @@unique([user_id, session_id])
+  @@index([user_id])
+}
+
+/// Weekly reflection entries from users
+model user_reflections {
+  id              String   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  user_id         String   @db.Uuid
+  week_start      DateTime @db.Date
+  reflection_text String
+  created_at      DateTime @default(now()) @db.Timestamptz(6)
+  updated_at      DateTime @updatedAt @db.Timestamptz(6)
+
+  // Relations
+  user users @relation(fields: [user_id], references: [id], onDelete: Cascade)
+
+  @@unique([user_id, week_start])
+  @@index([user_id])
+  @@index([week_start])
+}
+
+// ============================================
+// EMAIL SYSTEM
+// ============================================
+
+/// Email logs for tracking sent emails via Resend
+model email_logs {
+  id         String      @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  user_id    String      @db.Uuid
+  template   String      @db.VarChar(50)
+  subject    String      @db.VarChar(255)
+  status     EmailStatus @default(PENDING)
+  resend_id  String?     @db.VarChar(100)
+  sent_at    DateTime?   @db.Timestamptz(6)
+  opened_at  DateTime?   @db.Timestamptz(6)
+  clicked_at DateTime?   @db.Timestamptz(6)
+  created_at DateTime    @default(now()) @db.Timestamptz(6)
+
+  // Relations
+  user users @relation(fields: [user_id], references: [id], onDelete: Cascade)
+
+  @@index([user_id])
+  @@index([template])
+  @@index([status])
+  @@index([created_at])
+}
+
+// ============================================
+// ENUMS
+// ============================================
+
+/// User subscription status
+enum SubscriptionStatus {
+  TRIAL
+  ACTIVE
+  CANCELLED
+  EXPIRED
+}
+
+/// User onboarding situation
+enum UserSituation {
+  QUIT
+  REDUCE
+  CURIOUS
+}
+
+/// Session category types
+enum SessionTypeKey {
+  YOGA
+  BREATH
+  MIND
+  SLEEP
+  CREATE
+}
+
+/// Media format for sessions
+enum MediaType {
+  VIDEO
+  AUDIO
+  TEXT
+}
+
+/// Email delivery status
+enum EmailStatus {
+  PENDING
+  SENT
+  DELIVERED
+  OPENED
+  CLICKED
+  BOUNCED
+  FAILED
+}

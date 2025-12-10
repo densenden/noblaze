@@ -1,0 +1,436 @@
+{
+  "common": {
+    "start": "Start",
+    "getStarted": "Get Started",
+    "next": "Next",
+    "back": "Back",
+    "save": "Save",
+    "cancel": "Cancel",
+    "skip": "Skip",
+    "continue": "Continue",
+    "done": "Done",
+    "close": "Close",
+    "loading": "Loading...",
+    "error": "Error",
+    "retry": "Try again",
+    "yes": "Yes",
+    "no": "No",
+    "ok": "OK",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "edit": "Edit",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "refresh": "Refresh",
+    "seeAll": "See all",
+    "learnMore": "Learn more"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "network": "No internet connection. Please check your connection.",
+    "auth": "Authentication error. Please sign in again.",
+    "notFound": "Not found.",
+    "sessionLoad": "Could not load session.",
+    "saveFailed": "Save failed. Please try again.",
+    "required": "This field is required.",
+    "invalidEmail": "Please enter a valid email address.",
+    "passwordTooShort": "Password must be at least 8 characters."
+  },
+  "success": {
+    "saved": "Successfully saved!",
+    "updated": "Successfully updated!",
+    "deleted": "Successfully deleted!",
+    "sessionCompleted": "Session completed!"
+  },
+  "onboarding": {
+    "welcome": {
+      "title": "Welcome to NoBlaze",
+      "subtitle": "You're stepping out of the haze. This app gives you better options when the craving hits.",
+      "tagline": "Clear mind. Free life."
+    },
+    "situation": {
+      "title": "Where are you right now?",
+      "quit": "I just quit",
+      "reduce": "I want to reduce",
+      "curious": "I'm just curious"
+    },
+    "times": {
+      "title": "When do you usually consume?",
+      "subtitle": "Select all times that apply.",
+      "morning": "Morning",
+      "afternoon": "Afternoon",
+      "evening": "Evening",
+      "night": "Night",
+      "weekend": "Weekend only"
+    },
+    "goals": {
+      "title": "What's most important to you?",
+      "subtitle": "Select your priorities.",
+      "focus": "Focus & clarity",
+      "relaxation": "Relaxation without weed",
+      "sleep": "Better sleep",
+      "stress": "Stress stability"
+    },
+    "progress": {
+      "step": "Step {{current}} of {{total}}"
+    }
+  },
+  "home": {
+    "greeting": "Hi {{name}}",
+    "greetingDefault": "Hi",
+    "intention": "Today: Stay clear, don't smoke.",
+    "intentionAlt": "Your day. Your choice.",
+    "sosButton": "I want to smoke right now",
+    "sosButtonShort": "SOS - I need help",
+    "quickAccess": {
+      "title": "Quick Access",
+      "reset": "3-Minute Reset",
+      "resetDesc": "Quick breath reset",
+      "focus": "10-Minute Focus Flow",
+      "focusDesc": "Clarity and energy",
+      "evening": "Evening Routine",
+      "eveningDesc": "Wind down for the evening"
+    },
+    "summary": {
+      "title": "Your Day",
+      "sessions": "{{count}} session today",
+      "sessions_plural": "{{count}} sessions today",
+      "noSessions": "No sessions today yet",
+      "mood": "Mood: {{score}}/10",
+      "streak": "{{days}} day streak"
+    },
+    "trial": {
+      "title": "Trial Period",
+      "daysLeft": "{{days}} days left",
+      "dayLeft": "1 day left",
+      "expired": "Trial ended",
+      "upgrade": "Upgrade now"
+    }
+  },
+  "sos": {
+    "header": "What's happening right now?",
+    "intro": "Let's find out what can help you right now.",
+    "mood": {
+      "title": "How are you feeling?",
+      "subtitle": "Choose the feeling that fits best.",
+      "stressed": "Stressed",
+      "empty": "Empty",
+      "sad": "Sad",
+      "irritable": "Irritable",
+      "bored": "Bored",
+      "anxious": "Anxious",
+      "overwhelmed": "Overwhelmed",
+      "restless": "Restless"
+    },
+    "time": {
+      "title": "How much time do you have?",
+      "subtitle": "Select the available time.",
+      "short": "3 min",
+      "shortDesc": "Quick reset",
+      "medium": "10 min",
+      "mediumDesc": "Focused session",
+      "long": "20+ min",
+      "longDesc": "Deep relaxation"
+    },
+    "options": {
+      "title": "Your options",
+      "subtitle": "Based on your selection",
+      "showOptions": "Show me options",
+      "noOptions": "No matching sessions found.",
+      "tryAgain": "Try a different selection"
+    },
+    "encouragement": {
+      "start": "You've got this. Let's begin.",
+      "during": "Stay with it. You're doing great.",
+      "after": "Well done! You chose yourself."
+    }
+  },
+  "session": {
+    "categories": {
+      "breath": "Breathwork",
+      "yoga": "Yoga",
+      "mind": "Mind",
+      "sleep": "Sleep",
+      "create": "Creative"
+    },
+    "details": {
+      "duration": "{{minutes}} min",
+      "difficulty": "Difficulty",
+      "difficultyLevels": {
+        "easy": "Easy",
+        "medium": "Medium",
+        "hard": "Advanced"
+      }
+    },
+    "player": {
+      "play": "Play",
+      "pause": "Pause",
+      "restart": "Restart",
+      "complete": "Complete"
+    },
+    "whyHelps": {
+      "title": "Why does this help?",
+      "hint": "A note for this moment",
+      "hintText": "You don't have to be perfect, just stay present."
+    },
+    "postCheck": {
+      "title": "How do you feel now?",
+      "subtitle": "Quick check-in after the session",
+      "mood": "Mood",
+      "moodScale": "1 = bad, 10 = great",
+      "craving": "Craving",
+      "cravingScale": "1 = no craving, 10 = strong craving",
+      "optional": "Optional"
+    },
+    "success": "Nice. You chose yourself, not the joint.",
+    "successAlt": "Strong! Every session counts.",
+    "slip": {
+      "title": "It happened",
+      "message": "Okay, it happened. You're not back to zero. Let's see what you can do differently next time.",
+      "continue": "Keep going"
+    }
+  },
+  "explore": {
+    "title": "Explore",
+    "subtitle": "Find the perfect session for you",
+    "tabs": {
+      "all": "All",
+      "quick": "Quick (<5 min)",
+      "focus": "Focus & Energy",
+      "relaxation": "Relaxation & Sleep",
+      "mind": "Mind & Learning",
+      "creativity": "Creativity"
+    },
+    "types": {
+      "video": "Video",
+      "audio": "Audio",
+      "guide": "Guide"
+    },
+    "favorites": {
+      "title": "Favorites",
+      "empty": "No favorites yet. Tap the star to save sessions.",
+      "add": "Add to favorites",
+      "remove": "Remove from favorites"
+    },
+    "locked": {
+      "title": "Premium Session",
+      "message": "This session is part of NoBlaze Plus.",
+      "unlock": "Unlock"
+    },
+    "empty": {
+      "title": "No sessions found",
+      "message": "Try a different category."
+    }
+  },
+  "journey": {
+    "title": "Your Journey",
+    "subtitle": "Your progress at a glance",
+    "weekOverview": {
+      "title": "This Week",
+      "days": {
+        "mon": "Mon",
+        "tue": "Tue",
+        "wed": "Wed",
+        "thu": "Thu",
+        "fri": "Fri",
+        "sat": "Sat",
+        "sun": "Sun"
+      }
+    },
+    "stats": {
+      "title": "Statistics",
+      "totalSessions": "Sessions this week",
+      "totalSessionsAll": "Total sessions",
+      "mostUsed": "Most used",
+      "streak": "Current streak",
+      "streakDays": "{{days}} days",
+      "longestStreak": "Longest streak",
+      "avgMood": "Average mood",
+      "avgCraving": "Average craving"
+    },
+    "reflection": {
+      "title": "Weekly Reflection",
+      "question": "What helped you most this week?",
+      "placeholder": "Write your thoughts here...",
+      "saved": "Reflection saved",
+      "previous": "Previous reflections"
+    },
+    "mood": {
+      "title": "Mood Trend",
+      "subtitle": "Your mood over the last 7 days",
+      "improving": "Your mood is improving!",
+      "stable": "Your mood is stable.",
+      "needsAttention": "Take care of yourself."
+    },
+    "craving": {
+      "title": "Craving Trend",
+      "subtitle": "Your craving over the last 7 days",
+      "decreasing": "Your craving is decreasing!",
+      "stable": "Your craving is stable.",
+      "increasing": "The craving is stronger. Stay with it."
+    },
+    "empty": {
+      "title": "No data yet",
+      "message": "Start your first session to see your progress."
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "sections": {
+      "preferences": "Preferences",
+      "account": "Account",
+      "subscription": "Subscription",
+      "support": "Support & Info"
+    },
+    "language": {
+      "title": "Language",
+      "de": "Deutsch",
+      "en": "English"
+    },
+    "theme": {
+      "title": "Theme",
+      "dark": "Dark",
+      "light": "Light",
+      "system": "System"
+    },
+    "notifications": {
+      "title": "Notifications",
+      "reminders": "Reminders",
+      "remindersDesc": "Daily reminders for your practice"
+    },
+    "account": {
+      "title": "Account",
+      "signedInAs": "Signed in as",
+      "email": "Email",
+      "signOut": "Sign out",
+      "signOutConfirm": "Are you sure you want to sign out?",
+      "deleteAccount": "Delete account",
+      "deleteAccountConfirm": "Are you sure you want to delete your account? This action cannot be undone."
+    },
+    "subscription": {
+      "title": "Subscription",
+      "status": "Status",
+      "trial": "Trial",
+      "trialDays": "{{days}} days left",
+      "active": "Active",
+      "activeUntil": "Active until {{date}}",
+      "cancelled": "Cancelled",
+      "expired": "Expired",
+      "manage": "Manage subscription",
+      "upgrade": "Upgrade to Plus",
+      "restore": "Restore purchase"
+    },
+    "links": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "help": "Professional Help",
+      "helpDesc": "Resources for professional support",
+      "feedback": "Send feedback",
+      "about": "About NoBlaze",
+      "version": "Version {{version}}"
+    }
+  },
+  "paywall": {
+    "title": "Your trial has ended",
+    "titleAlt": "Upgrade to NoBlaze Plus",
+    "subtitle": "Unlock all content with NoBlaze Plus",
+    "benefits": {
+      "title": "What you get:",
+      "unlimited": "Unlimited access to all sessions",
+      "programs": "Structured programs (4-8 weeks)",
+      "offline": "Offline downloads",
+      "stats": "Extended statistics",
+      "priority": "Priority support"
+    },
+    "pricing": {
+      "title": "Choose your plan",
+      "monthly": {
+        "title": "Monthly",
+        "price": "{{price}}/month",
+        "priceValue": "3.99"
+      },
+      "annual": {
+        "title": "Annual",
+        "price": "{{price}}/year",
+        "priceValue": "39.00",
+        "save": "Save 18%",
+        "popular": "Most popular"
+      }
+    },
+    "subscribe": "Subscribe now",
+    "subscribing": "Subscribing...",
+    "restore": "Restore purchase",
+    "terms": "By subscribing, you agree to our Terms of Service and Privacy Policy.",
+    "cancel": "Later"
+  },
+  "auth": {
+    "signIn": {
+      "title": "Sign In",
+      "subtitle": "Welcome back!",
+      "email": "Email",
+      "emailPlaceholder": "your@email.com",
+      "password": "Password",
+      "passwordPlaceholder": "Your password",
+      "button": "Sign In",
+      "forgotPassword": "Forgot password?",
+      "noAccount": "Don't have an account?",
+      "signUpLink": "Sign Up"
+    },
+    "signUp": {
+      "title": "Sign Up",
+      "subtitle": "Start your journey",
+      "name": "Name",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "your@email.com",
+      "password": "Password",
+      "passwordPlaceholder": "At least 8 characters",
+      "button": "Sign Up",
+      "hasAccount": "Already have an account?",
+      "signInLink": "Sign In"
+    },
+    "forgotPassword": {
+      "title": "Reset Password",
+      "subtitle": "We'll send you a link to reset your password.",
+      "email": "Email",
+      "emailPlaceholder": "your@email.com",
+      "button": "Send link",
+      "backToSignIn": "Back to Sign In"
+    }
+  },
+  "breathwork": {
+    "title": "Breathing Exercise",
+    "patterns": {
+      "box": {
+        "title": "Box Breathing",
+        "description": "4-4-4-4: In, Hold, Out, Hold"
+      },
+      "478": {
+        "title": "4-7-8 Breathing",
+        "description": "Calming and sleep-inducing"
+      },
+      "coherent": {
+        "title": "Coherent Breathing",
+        "description": "5 breaths per minute"
+      }
+    },
+    "phases": {
+      "inhale": "Inhale",
+      "hold": "Hold",
+      "exhale": "Exhale",
+      "rest": "Rest"
+    },
+    "controls": {
+      "start": "Start",
+      "pause": "Pause",
+      "resume": "Resume",
+      "stop": "Stop",
+      "selectPattern": "Select a pattern"
+    },
+    "timer": {
+      "remaining": "{{minutes}}:{{seconds}} remaining",
+      "completed": "Breathing exercise completed!"
+    }
+  }
+}
